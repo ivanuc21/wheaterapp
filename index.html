@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="main_container">
+            
+            <div class="search_box">
+                <input type="text" class="search_box" id="city">
+                <button type="button" class="search_button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <p>Ejemplo: "Santiago"</p>
+            </div>
+
+            <div class="result_box">
+                <h1 id="city_name"></h1>
+                <span id="date"></span>
+                <img id="weather_icon" title="weather_icon" alt="weather_icon">
+                <p id="temperature"></p>
+                <p id="weather_description"></p>
+                <div class="weather_info">
+                    <p id="humidity"></p>
+                    <p id="wind"></p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+    <script src="https://kit.fontawesome.com/4799f5c0de.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
