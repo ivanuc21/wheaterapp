@@ -30,20 +30,30 @@ buttonSearch.addEventListener('click', function () {
 })
 
 async function checkWeather(city) {
-    const URL = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${API_KEY}&lang=es`
+    const URL = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${API_KEY}&lang=es`;
 
     try {
-        const response = await fetch(URL)
-        const data = await response.json()
-        console.log(data)
+        const response = await fetch(URL);
+        const data = await response.json();
+        console.log(data);
+
         if (data.cod === 404) {
-            alert('Ciudad no encontrada')
+            Swal.fire({
+                icon: 'warning',
+                title: 'Ciudad no encontrada',
+                text: 'Verifica el nombre e intenta nuevamente.',
+            });
             return;
         }
-        showWeatherData(data)
+        showWeatherData(data);
+
     } catch (error) {
-        alert('Ocurrio un error')
-        console.log(error)
+        Swal.fire({
+            icon: 'error',
+            title: 'Error',
+            text: 'Ocurrió un problema al obtener los datos del clima.',
+        });
+        console.error(error);
     }
 }
 
