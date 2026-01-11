@@ -6,28 +6,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather App</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
 </head>
 
 <body>
     <main>
         <div class="main_container">
-            
+            <h1>El Tiempo</h1>
+            <p>Busca el clima de cualquier ciudad</p>
             <div class="search_box">
-                <input type="text" class="search_box" id="city">
-                <button type="button" class="search_button"><i class="fa-solid fa-magnifying-glass"></i></button>
-                <p>Ejemplo: "Santiago"</p>
+                <input type="text" class="search_box" placeholder="Buscar Ciudad..." style="text-align: start;"
+                    id="city">
+                <button type="button" class="search_button" id="search_button"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
             </div>
 
-            <div class="result_box">
-                <h1 id="city_name"></h1>
-                <span id="date"></span>
-                <img id="weather_icon" title="weather_icon" alt="weather_icon">
-                <p id="temperature"></p>
-                <p id="weather_description"></p>
-                <div class="weather_info">
-                    <p id="humidity"></p>
-                    <p id="wind"></p>
-                </div>
+            <div class="result_box" id="result_box">
+                <h2 id="city_name">
+                    </h1>
+                    <h3 id="date"></h3>
+                    <img id="weather_icon" class="weather_icon" title="weather_icon" alt="weather_icon">
+                    <p id="temperature"></p>
+                    <p id="weather_description"></p>
+                    <div class="weather_info">
+                        <p id="humidity"></p>
+                        <p id="feels_like"></p>
+                        <p id="wind_speed"></p>
+                    </div>
             </div>
         </div>
     </main>

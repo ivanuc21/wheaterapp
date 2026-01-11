@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    background: linear-gradient(90deg, rgb(189, 233, 255) 0%, rgb(125, 205, 252) 64%, rgb(155, 213, 249) 100%);
+}
+
+h2 {
+    margin: 15px;
+    margin-bottom: 0;
+}
+
+.main_container {
+    height: 100vh;
+    padding: 15px;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 6px;
+    height: 80%;
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.search_box {
+    margin-top: 10px;
+    width: 80%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.search_box input {
+    border-radius: 6px 0 0 6px;
+    height: 25px;
+    border: none;
+    flex: 1;
+    margin-top: 0;
+    padding: 5px;
+    font-size: 16px;
+    max-width: 50%;
+    background: rgba(128, 202, 248, 0.7)
+}
+
+.search_box input::placeholder {
+    color: #ffffff;
+}
+
+.search_box input:focus {
+    background-color: white;
+}
+
+.search_box button {
+    border: none;
+    border-radius: 0 6px 6px 0;
+    background-color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search_box button:hover {
+    background-color: #e0e0e0;
+
+}
+
+.result_box {
+    display: none;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    margin-top: 10px;
+}
+
+.result_box #city_name {
+    font-size: 3rem;
+}
+
+.result_box #date {
+    font-size: 1rem;
+    color: #e5e4e4;
+}
+
+.result_box #temperature {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.weather_info {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border-radius: 6px;
+    flex-wrap: wrap;
+}
+
+.weather_info p {
+    background-color: rgba(102, 172, 215, 0.7);
+    padding: 15px;
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .main_container {
+        width: 90%;
+    }
+
+    .search_box {
+        width: 100%;
+    }
+
+    .search_box input {
+        max-width: 100%;
+    }
+}
